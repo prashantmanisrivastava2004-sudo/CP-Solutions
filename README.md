@@ -8,7 +8,7 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 172**
+**Total solved: 173**
 
 ## Codeforces
 
@@ -61,7 +61,7 @@ Solutions from the CSES Problem Set, organized by section.
 
 Solutions organized by difficulty rating.
 
-**Solved: 107**
+**Solved: 108**
 
 | Difficulty | Solved |
 | --- | --- |
@@ -71,7 +71,7 @@ Solutions organized by difficulty rating.
 | [800](./codechef/800) | 4 |
 | [900](./codechef/900) | 4 |
 | [1000](./codechef/1000) | 15 |
-| [1100](./codechef/1100) | 12 |
+| [1100](./codechef/1100) | 13 |
 | [1200](./codechef/1200) | 12 |
 | [1300](./codechef/1300) | 5 |
 | [1400](./codechef/1400) | 9 |
