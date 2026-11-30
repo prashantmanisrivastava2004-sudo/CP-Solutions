@@ -19,10 +19,8 @@ int main() {
             while (st.size() > 0 && st.top() > arr[i]) {
                 st.pop();
             }
-            if(st.size()==0){
-                ans[i]=-1;
-            }else{
-            ans[i] = st.top();
+            if(st.size() !=0){
+                ans[i]= st.top();
             }
             st.push(arr[i]);
         }
