@@ -76,8 +76,8 @@ Solutions organized by difficulty rating.
 | [1300](./codechef/1300) | 5 |
 | [1400](./codechef/1400) | 9 |
 | [1500](./codechef/1500) | 7 |
-| [1600](./codechef/1600) | 6 |
-| [1700](./codechef/1700) | 3 |
+| [1600](./codechef/1600) | 5 |
+| [1700](./codechef/1700) | 4 |
 | [1800](./codechef/1800) | 1 |
 | [Unrated](./codechef/Unrated) | 26 |
 
