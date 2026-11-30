@@ -6,9 +6,7 @@ vector<int>prev_min(vector<int>&arr){
         while(st.size()>0 && arr[st.top()]>=arr[i]){
             st.pop();
         }
-        if(!st.empty()){
-            ans[i]= st.top();
-        }
+        ans[i]= st.empty()?-1:st.top();
         st.push(i);
     }
     return ans;
